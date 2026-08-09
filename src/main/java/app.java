@@ -1,6 +1,6 @@
 class App {
     public static void main(String[] args) {
-        System.out.println("🚀 Jenkins + Maven + Docker Pipeline Running!");
+        System.out.println("Jenkins  Maven  Docker Pipeline Running!");
         
         for (int i = 1; i <= 5; i++) {
             System.out.println("Step " + i + " executed");
@@ -9,6 +9,6 @@ class App {
             } catch (Exception e) {}
         }
 
-        System.out.println("✅ Build Successful!");
+        System.out.println("Build Successful!");
     }
 }
